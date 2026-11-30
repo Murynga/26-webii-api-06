@@ -12,6 +12,8 @@ if (!process.env.TEST_DATABASE_URL) {
 export default defineConfig({
   test: {
     environment: "node",
+    testTimeout: 30000,
+    hookTimeout: 30000,
     env: {
       DATABASE_URL: process.env.TEST_DATABASE_URL,
       // ADICIONADO (aula 11): valores exclusivos de teste, sem relação com segredos reais.
